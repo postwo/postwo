@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Backend%20Developer%20-%20Always%20Learning&descAlignY=62&descSize=20" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Physical%20AI%20%C2%B7%20Robot%20Software%20Developer&descAlignY=62&descSize=20" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6DB33F&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;Spring+Boot+%26+JPA+%ED%95%99%EC%8A%B5+%EC%A4%91;Redis+%7C+Kafka+%7C+Kotlin+%EB%8F%84%EC%A0%84+%EC%A4%91" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6DB33F&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;ROS+2+%7C+Nav2+%7C+Qt+%7C+FastAPI+%7C+Unity" alt="typing" />
 
 </div>
 
@@ -10,9 +10,12 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 **Spring Boot / JPA** 기반 백엔드를 중심으로 공부하고 있습니다.
-- 🔐 OAuth, 게시판 CRUD 등 **직접 만들어보며 배우는** 스타일입니다.
-- 📈 요즘은 **Redis · Kafka · Kotlin · TypeScript** 로 영역을 넓히는 중!
+**끝까지 확인하는 Physical AI 개발자, 최치언입니다.**
+
+- 🤖 TurtleBot3 · LIMO 실물 로봇과 Unity 시뮬레이션으로 팀 프로젝트 3개를 진행했고, 로봇 노드(C++ · Python)부터 서버, 관제 화면까지 데이터가 흐르는 전 구간을 직접 만들었습니다.
+- 🔗 Nav2 주행 튜닝, 초음파 안전 게이트, 다른 네트워크의 로봇 연결, 로봇암 키팅처럼 센서 · 주행 · 서버 · 화면을 잇는 통합을 주로 맡았습니다.
+- 🔍 문제가 생기면 하드웨어와 소프트웨어로 나눠 원인을 좁히고, 전후를 직접 측정해 확인한 뒤 트러블슈팅 문서로 남깁니다.
+- 🌱 로봇 이전에는 Spring Boot · JPA 백엔드를 공부했고, 그 경험을 로봇 관제 서버(FastAPI · PostgreSQL)에 쓰고 있습니다.
 
 <br/>
 
@@ -20,7 +23,19 @@
 
 <table>
   <tr>
-    <th align="center" width="150">Languages</th>
+    <th align="center" width="150">Robotics</th>
+    <td>
+      <img src="https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/Nav2-22314E?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/Cartographer-22314E?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/ArUco-22314E?style=flat&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/TurtleBot3-000000?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/LIMO-0085CA?style=flat" />
+      <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <th align="center">Languages</th>
     <td>
       <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" />
@@ -64,16 +79,6 @@
       <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" />
       <img src="https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white" />
       <img src="https://img.shields.io/badge/WebSocket-010101?style=flat&logo=socketdotio&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <th align="center">Robotics</th>
-    <td>
-      <img src="https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat&logo=ros&logoColor=white" />
-      <img src="https://img.shields.io/badge/Nav2-22314E?style=flat&logo=ros&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cartographer-22314E?style=flat&logo=ros&logoColor=white" />
-      <img src="https://img.shields.io/badge/ArUco-22314E?style=flat&logo=opencv&logoColor=white" />
-      <img src="https://img.shields.io/badge/TurtleBot3-000000?style=flat&logo=ros&logoColor=white" />
     </td>
   </tr>
   <tr>
