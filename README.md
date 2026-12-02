@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Robotics%20Software%20Developer%20-%20Always%20Learning&descAlignY=62&descSize=20" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=%EC%B5%9C%EC%B9%98%EC%96%B8&fontSize=70&fontAlignY=40&desc=Robotics%20Software%20Developer%20-%20Always%20Learning&descAlignY=62&descSize=20" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E86DE&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;Robotics+Software+Developer+%F0%9F%A4%96;ROS+2+%7C+Nav2+%7C+SLAM+%7C+Gazebo+%7C+RViz2" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E86DE&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+%EC%B5%9C%EC%B9%98%EC%96%B8+%F0%9F%91%8B;Robotics+Software+Developer+%F0%9F%A4%96;ROS+2+%7C+Nav2+%7C+SLAM+%7C+Gazebo+%7C+RViz2" alt="typing" />
 
 </div>
 
