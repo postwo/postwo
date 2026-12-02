@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Robotics%20Software%20Developer%20-%20Always%20Learning&descAlignY=62&descSize=20" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E86DE&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;Robotics+Software+Developer+%F0%9F%A4%96;ROS+2+%7C+Nav2+%7C+Vision+%7C+Digital+Twin" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E86DE&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;Robotics+Software+Developer+%F0%9F%A4%96;ROS+2+%7C+Nav2+%7C+SLAM+%7C+Gazebo+%7C+RViz2" alt="typing" />
 
 </div>
 
@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🤖 **ROS 2 Humble** 기반 자율주행 로봇 소프트웨어를 중심으로 공부하고 있습니다.
-- 🧭 **Nav2 · Cartographer · ArUco** 로 SLAM, 자율 주행, 정밀 파킹을 구현해 봤습니다.
+- 🧭 **Nav2 · Cartographer · ArUco** 로 SLAM, 자율 주행, 정밀 파킹을 구현하고, **Gazebo · RViz2** 로 시뮬레이션하고 시각화했습니다.
 - 🖥️ 로봇만이 아니라 **Qt 관제 대시보드 · FastAPI 서버 · PostgreSQL · MQTT** 까지 시스템 전체를 **직접 만들어보며 배우는** 스타일입니다.
 - 👁️ 요즘은 **YOLO · CNN 비전 검사 · Unity 디지털 트윈** 으로 영역을 넓히는 중!
 
@@ -25,6 +25,7 @@
     <td>
       <img src="https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat&logo=ros&logoColor=white" />
       <img src="https://img.shields.io/badge/Nav2-22314E?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/SLAM-22314E?style=flat&logo=ros&logoColor=white" />
       <img src="https://img.shields.io/badge/Cartographer-22314E?style=flat&logo=ros&logoColor=white" />
       <img src="https://img.shields.io/badge/ArUco-22314E?style=flat&logo=opencv&logoColor=white" />
       <img src="https://img.shields.io/badge/TurtleBot3-000000?style=flat&logo=ros&logoColor=white" />
@@ -33,6 +34,8 @@
   <tr>
     <th align="center">Simulation / Twin</th>
     <td>
+      <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/RViz2-22314E?style=flat&logo=ros&logoColor=white" />
       <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" />
     </td>
   </tr>
