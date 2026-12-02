@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Physical%20AI%20%C2%B7%20Robot%20Software%20Developer&descAlignY=62&descSize=20" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=postwo&fontSize=70&fontAlignY=40&desc=Robot%20Software%20Developer&descAlignY=62&descSize=20" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6DB33F&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+postwo+%F0%9F%91%8B;ROS+2+%7C+Nav2+%7C+Qt+%7C+FastAPI+%7C+Unity" alt="typing" />
 
@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-**끝까지 확인하는 Physical AI 개발자, 최치언입니다.**
+**끝까지 확인하는 로봇 SW 개발자, 최치언입니다.**
 
 - 🤖 TurtleBot3 · LIMO 실물 로봇과 Unity 시뮬레이션으로 팀 프로젝트 3개를 진행했고, 로봇 노드(C++ · Python)부터 서버, 관제 화면까지 데이터가 흐르는 전 구간을 직접 만들었습니다.
 - 🔗 Nav2 주행 튜닝, 초음파 안전 게이트, 다른 네트워크의 로봇 연결, 로봇암 키팅처럼 센서 · 주행 · 서버 · 화면을 잇는 통합을 주로 맡았습니다.
