@@ -97,7 +97,7 @@
     </td>
   </tr>
   <tr>
-    <th align="center">Database / Cache</th>
+    <th align="center">Database</th>
     <td>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
